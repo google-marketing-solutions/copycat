@@ -13,11 +13,11 @@
 # limitations under the License.
 
 import json
+from unittest import mock
 
 from absl.testing import absltest
 from absl.testing import parameterized
 from vertexai import generative_models
-import mock
 import pandas as pd
 import pydantic
 

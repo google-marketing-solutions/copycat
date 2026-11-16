@@ -15,10 +15,10 @@
 """Models used for testing, which don't require a real VertexAI call."""
 
 from typing import Any, Callable
+from unittest import mock
 
 from vertexai import language_models
 from vertexai.generative_models import _generative_models as generative_models
-import mock
 import numpy as np
 import pandas as pd
 

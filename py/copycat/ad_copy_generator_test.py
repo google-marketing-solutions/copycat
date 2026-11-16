@@ -13,12 +13,12 @@
 # limitations under the License.
 
 import textwrap
+from unittest import mock
 
 from absl.testing import absltest
 from absl.testing import parameterized
 from vertexai import generative_models
 from vertexai import language_models
-import mock
 import pandas as pd
 import requests
 

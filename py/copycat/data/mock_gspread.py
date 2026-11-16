@@ -15,9 +15,9 @@
 """A mock gspread client for testing."""
 
 from typing import Any
+from unittest import mock
 
 import gspread
-import mock
 
 MOCK_SHEETS_URL_PREFIX = "https://mock.sheets.com/spreadsheet/"
 
