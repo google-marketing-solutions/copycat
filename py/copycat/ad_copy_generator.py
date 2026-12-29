@@ -239,7 +239,7 @@ class AdCopyVectorstore:
 
     embeddings = []
 
-    texts_batch_iterator = np.array_split(texts, n_batches)
+    texts_batch_iterator = np.array_split(texts, n_batches)  # pyrefly: ignore[no-matching-overload]
     if progress_bar:
       texts_batch_iterator = tqdm.tqdm(
           texts_batch_iterator,
